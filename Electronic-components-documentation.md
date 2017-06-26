@@ -1,0 +1,1 @@
+http://datasheet.octopart.com/RG1986-8-6-Electrocube-datasheet-43728750.pdf
