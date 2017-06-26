@@ -3,3 +3,6 @@ https://www.raspberrypi.org/blog/gpio-zero-a-friendly-python-api-for-physical-co
 
 GPIO Pinout  
 https://pinout.xyz/#  
+
+GPIO Zero Documentation:  
+http://gpiozero.readthedocs.io/en/stable/recipes.html  
